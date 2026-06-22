@@ -4,6 +4,7 @@ class Add_Two_Numbers {
                 ListNode dummy = new ListNode(-1);
                 ListNode curr = dummy;
                 int carry = 0;
+                //this code is write by me
                 while (l1 != null || l2 != null || carry != 0) {
                         int val1 = 0, val2 = 0;
                         if (l1 != null) {
